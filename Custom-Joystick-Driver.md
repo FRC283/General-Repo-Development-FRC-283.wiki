@@ -1,0 +1,1 @@
+Idea for Summer Project: Write a driver for windows so that we can control a robot via WPI with a weird item like a bannana or a Nintendo Power Glove or similar
